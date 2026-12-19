@@ -4,9 +4,9 @@ public:
         string ans="";
         for(int i=0;i<words.size();i++){
             ans+=words[i];
-            if(ans.length()>=s.length()){
-                if(s==ans) return true;
-            }
+            
+            if(s==ans) return true;
+            
         }
         return false;
     }
