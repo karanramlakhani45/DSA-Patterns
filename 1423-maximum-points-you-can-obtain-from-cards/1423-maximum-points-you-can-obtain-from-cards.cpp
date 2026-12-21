@@ -9,11 +9,11 @@ public:
         }
         int maxsum=0;
         maxsum=lsum;
-        int r=n-1;
+        // int r=n-1;
         for(int i=k-1;i>=0;i--){
             lsum-=cardPoints[i];
-            rsum+=cardPoints[r];
-            r--;
+            rsum+=cardPoints[n-(k-i)];
+            // r--;
             maxsum=max(maxsum,lsum+rsum);
             
         }
