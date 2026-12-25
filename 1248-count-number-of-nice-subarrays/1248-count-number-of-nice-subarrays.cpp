@@ -3,15 +3,15 @@ public:
     int find(vector<int>& nums, int k){
         int n=nums.size();
         int l=0;
-        int sum=0;
+        int oc=0;
         int c=0;
         int r=0;
 
         while(r<n){
             
-            sum+=(nums[r]%2);
-            while(sum>k){
-                sum-=(nums[l]%2);
+            if(nums[r]%2!=0) oc++;
+            while(oc>k){
+                if(nums[l]%2!=0) oc--;
                 l++;
             }
             c+=(r-l-1);
