@@ -7,7 +7,7 @@ public:
         int c=0;
         int r=0;
 
-        while(r<n){
+        while(l<n && r<n){
             
             if(nums[r]%2!=0) oc++;
             while(oc>k){
