@@ -8,7 +8,9 @@ public:
         }
         vector<int> v;
         for(auto &it:m){
-            if(it.second%2!=0) v.push_back(it.first);
+            if(it.second%2!=0){
+                v.push_back(it.first);
+            } 
         }
         sort(v.begin(),v.end());
         return v;
