@@ -1,0 +1,26 @@
+class Solution {
+public:
+    bool isValidSudoku(vector<vector<char>>& board) {
+        for(int i=0;i<9;i++){
+            for(int j=0;j<9;j++){
+                if(!isvalid(i,j,board)){
+                    return false;
+                }
+            }
+        }
+        return true;
+    }
+    bool isvalid(int row,int col ,vector<vector<char>> &board){
+        if(board[row][col]=='.') return true;
+        for(int i=0;i<9;i++){
+            if(col!=i && board[row][i]==board[row][col]) return false;
+            if(row!=i && board[i][col]==board[row][col]) return false;
+            if(((3*(row/3)+i/3)!=row || (3*(col/3)+i%3)!=col) && board[3*(row/3)+i/3][3*(col/3)+i%3]==board[row][col]) return false;
+        }
+        return true;
+    }
+};
+
+// Synced seamlessly with LeetHub Pro
+// Pro features: https://bit.ly/leethubpro | Free version: https://bit.ly/leethubv4
+// Get it here: https://chromewebstore.google.com/detail/bcilpkkbokcopmabingnndookdogmbna
