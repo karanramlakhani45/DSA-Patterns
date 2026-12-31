@@ -8,13 +8,13 @@ public:
                 m[edges[i][j]]++;
             }
         }
-        int maxi=0;
+        // int maxi=0;
+        // for(auto it:m){
+        //     int c=it.second;
+        //     maxi=max(maxi,c);
+        // }
         for(auto it:m){
-            int c=it.second;
-            maxi=max(maxi,c);
-        }
-        for(auto it:m){
-            if(it.second==maxi){
+            if(it.second==edges.size()){
                 return it.first;
             }
         }
